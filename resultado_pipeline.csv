@@ -1,0 +1,6 @@
+id,nome,conta,noticias
+1,Programador Trainee,"{'agência': '0001', 'número': '10001-1', 'saldo': -500.0}","[{'icone': 'https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg', 'descrição': 'Invista no seu futuro conosco e alcance seus objetivos!'}]"
+2,Programador Júnior,"{'agência': '0001', 'número': '20002-2', 'saldo': 500.0}","[{'icone': 'https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg', 'descrição': 'Invista no seu futuro conosco e alcance seus objetivos!'}]"
+3,Programador Pleno,"{'agência': '0001', 'número': '30003-3', 'saldo': 1500.0}","[{'icone': 'https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg', 'descrição': 'Invista no seu futuro conosco e alcance seus objetivos!'}]"
+4,Programador Pleno Plus+,"{'agência': '0001', 'número': '40004-4', 'saldo': 15000.0}","[{'icone': 'https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg', 'descrição': 'Invista no seu futuro conosco e alcance seus objetivos!'}]"
+5,Programador Sênior,"{'agência': '0001', 'número': '50005-5', 'saldo': 150000.0}","[{'icone': 'https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg', 'descrição': 'Invista no seu futuro conosco e alcance seus objetivos!'}]"
